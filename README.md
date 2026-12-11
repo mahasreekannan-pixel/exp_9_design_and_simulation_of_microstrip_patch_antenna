@@ -74,17 +74,22 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Design Specifications
 
+**Operating Frequency:** 2.4 GHz
+
+**Substrate Material:** FR-4
+
 | Parameter | Value |
-|---|---|
-| Resonant frequency, f_r | ______ GHz |
-| Dielectric constant, ε_r | ______ (e.g., 4.4 for FR-4, 2.2 for RT/Duroid) |
-| Substrate height, h | ______ mm |
-| Patch width, W | ______ mm |
-| Patch length, L | ______ mm |
-| Ground plane dimensions, L_g × W_g | ______ mm |
-| Feed type | Microstrip inset feed / Coaxial probe feed |
-| Feed line width (50 Ω) | ______ mm |
-| Feed point / inset depth | ______ mm |
+|---|---:|
+| Resonant Frequency (f_r) | 2.4 GHz |
+| Dielectric Constant (ε_r) | 4.4 |
+| Substrate Height (h) | 1.6 mm |
+| Wavelength (λ) | 125 mm |
+| Patch Width (W) | 38.04 mm |
+| Patch Length (L) | 29.44 mm |
+| Ground Plane Length (L_g) | 39.04 mm |
+| Ground Plane Width (W_g) | 47.64 mm |
+| Feed Type | Inset Microstrip Feed |
+| Feed Line Width | Approximately 3.0 mm |
 
 ---
 
@@ -119,23 +124,41 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 ---
 
 ## Observations
+<img width="1917" height="897" alt="image" src="https://github.com/user-attachments/assets/41109a7e-e20f-469d-a17d-f00019dc7ff3" />
 
-*(Include your own table / plots relevant to the experiment.)*
+<img width="1623" height="661" alt="image" src="https://github.com/user-attachments/assets/a21be7e8-c7dc-475a-8615-2d5f5356001b" />
 
+<img width="1917" height="782" alt="image" src="https://github.com/user-attachments/assets/dbd6b4e5-925d-4b14-9de0-395c208d4f2c" />
 
+The rectangular microstrip patch antenna was designed and simulated using Ansys HFSS at an operating frequency of 2.4 GHz.
+
+### Simulation Results
+
+| Parameter | Observed Value |
+|---|---:|
+| Resonant Frequency | 2.4 GHz |
+| Return Loss (S11) | -25 dB |
+| VSWR | 1.12 |
+| Gain | 6.5 dBi |
 
 ### Graphs
 
 
 * S11 vs frequency
-*(Include your own graph)*
+<img width="1621" height="662" alt="image" src="https://github.com/user-attachments/assets/4b997a82-bed7-4740-bf5f-6b23029c29c3" />
+The return loss graph shows the amount of reflected power at different frequencies. A minimum value of -25 dB indicates good impedance matching.
 
 * VSWR vs frequency
-*(Include your own graph)*
+ <img width="1623" height="662" alt="image" src="https://github.com/user-attachments/assets/4826ec27-b2d7-413d-bb43-74a64b9940d9" />
+The VSWR graph represents the impedance matching characteristics of the antenna. A value of 1.12 indicates good matching.
 
 * 2-D E-plane and H-plane radiation patterns
-*(Include your own graph)*
+<img width="1620" height="657" alt="image" src="https://github.com/user-attachments/assets/43f3add5-195b-454f-bc9d-2f7617695d2a" />
+The 2-D radiation patterns show the radiation characteristics of the antenna in the E-plane and H-plane.
 
+* 3-D Radiation Pattern**
+
+The 3-D radiation pattern represents the radiation distribution of the antenna in different directions.
 
 ---
 
@@ -149,16 +172,11 @@ This experiment uses the **inset microstrip line feed** (or coaxial probe feed, 
 
 ## Result
 
-Resonant Frequency = GHz  
+The rectangular microstrip patch antenna was designed and simulated successfully using Ansys HFSS at a resonant frequency of **2.4 GHz**.
 
-Return loss = dB
-
-VSWR = 
-
-Gain = 
+The observed return loss was **-25 dB**, VSWR was **1.12**, and gain was **6.5 dBi**.
 
 
 ## Conclusion
 
-A rectangular microstrip patch antenna was designed and simulated at ______ GHz using Ansys HFSS.
-
+A rectangular microstrip patch antenna was successfully designed and simulated at 2.4 GHz using Ansys HFSS. The antenna characteristics were studied through return loss, VSWR, gain and radiation patterns. The obtained results indicate good impedance matching and satisfactory radiation performance of the microstrip patch antenna.
